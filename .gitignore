@@ -1,0 +1,35 @@
+# Environment files
+.env
+
+# Django
+*.log
+*.pot
+*.pyc
+__pycache__/
+db.sqlite3
+/media
+media/
+
+# ChromaDB vector store
+chroma_db/
+
+# Virtual environment
+venv/
+env/
+.venv
+
+# Docker
+.dockerignore
+docker-compose.yml
+Dockerfile
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
