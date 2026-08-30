@@ -27,3 +27,7 @@ It uses a **hybrid retrieval** pipeline (dense embeddings with Chroma + BM25 lex
 - Python 3.10+
 - pip
 - Git
+
+## License
+
+[MIT](LICENSE) .
